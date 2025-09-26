@@ -17,10 +17,20 @@
 		<Author>YSNT</Author>
 		<Product>MegaStreamSuite.Common</Product>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<PackageTags>ysnt;megastreamutil</PackageTags>
+		<RepositoryType>git</RepositoryType>
+		<RepositoryUrl>https://github.com/YesVRC/MegaStreamSuite-Common</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/YesVRC/MegaStreamSuite-Common</PackageProjectUrl>
+		<Title>MegaStreamUtils Common Library</Title>
+		<Description>Mostly models for data I don't want to keep remaking</Description>
+		<PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+		<Copyright>YSNT</Copyright>
 	</PropertyGroup>
 
 	<ItemGroup>
-		<None Include="README.md" Pack="true" PackagePath="\"/>
+		<None Include="README.md" Pack="true" PackagePath="\" />
+		<None Include="LICENSE.txt" Pack="true" PackagePath="\" />
 	</ItemGroup>
   
 
